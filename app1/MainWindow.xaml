@@ -1,0 +1,24 @@
+﻿<Window x:Class="app1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:app1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBlock HorizontalAlignment="Left" Margin="42,66,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="26" Width="53" FontSize="20"><Run Language="th-th" Text="รายได้"/></TextBlock>
+        <TextBlock HorizontalAlignment="Left" Margin="42,110,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="26" Width="68" FontSize="20"><Run Text="ราย"/><Run Language="th-th" Text="จ่าย"/></TextBlock>
+        <TextBox x:Name="income" HorizontalAlignment="Left" Margin="115,69,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="227" Background="#FFD4D4D4" FontSize="18"/>
+        <TextBox x:Name="expenses" HorizontalAlignment="Left" Margin="115,111,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="227" Background="#FFD4D4D4" FontSize="18"/>
+        <TextBlock HorizontalAlignment="Left" Margin="365,71,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="26" Width="88" FontSize="20"><Run Language="th-th" Text="บาท "/><Run Text="/ "/><Run Language="th-th" Text="วัน"/></TextBlock>
+        <TextBlock HorizontalAlignment="Left" Margin="365,110,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="26" Width="88" FontSize="20"><Run Language="th-th" Text="บาท "/><Run Text="/ "/><Run Language="th-th" Text="วัน"/></TextBlock>
+        <TextBlock x:Name="price" HorizontalAlignment="Left" Margin="42,165,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="26" Width="146" FontSize="20" Text="ราคาของที่อยากได้"/>
+        <TextBox x:Name="expenses_Copy" HorizontalAlignment="Left" Margin="193,165,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="227" Background="#FFD4D4D4" FontSize="18"/>
+        <TextBlock HorizontalAlignment="Left" Margin="425,164,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="26" Width="88" FontSize="20" Text="บาท"/>
+        <Button Content="คำนวณ" HorizontalAlignment="Left" Margin="44,217,0,0" VerticalAlignment="Top" FontSize="20" Height="42" Width="86" Click="Button_Click"/>
+        <TextBlock HorizontalAlignment="Left" Margin="169,225,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="26" Width="173" FontSize="20" Text="คุณต้องเก็บเงินทั่งหมด"/>
+        <TextBox x:Name="expenses_Copy1" HorizontalAlignment="Left" Margin="347,225,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="227" Background="#FFD4D4D4" FontSize="18" AutomationProperties.IsRequiredForForm="True" IsReadOnly="True"/>
+
+    </Grid>
+</Window>
